@@ -1,3 +1,4 @@
+/* Author: Bao HQ. Copyright (c) Bao HQ, all rights reserved. Use requires a paid license, see LICENSE. */
 #include <stdbool.h>
 #include <stdint.h>
 #include <stdio.h>

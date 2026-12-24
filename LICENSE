@@ -1,0 +1,46 @@
+Commercial License (paid use)
+
+Copyright (c) 2026 Bao HQ. All rights reserved.
+Author and owner: Bao HQ
+
+This repository, its source code, compiled programs, data and documents (the
+"Software") belong to Bao HQ. The Software is not free and not open source.
+
+1. PAID LICENSE REQUIRED. You may use the Software only under a written license
+   that you have bought from Bao HQ. "Use" means to copy, build, install, run,
+   flash, fly, modify, or include in a product or service, in whole or in part.
+   This applies to every purpose: commercial, personal, educational, research,
+   internal and evaluation use.
+
+2. PRICE AND SCOPE. The price, the permitted use, the number of devices and the
+   duration are those written in the license you buy. Nothing outside that
+   license is permitted. Being able to read or download the Software grants no
+   right to use it.
+
+3. NO REDISTRIBUTION. You may not distribute, publish, sublicense, sell, rent or
+   otherwise transfer the Software or a modified version, as source code or in
+   compiled form, unless your written license says so.
+
+4. KEEP THE AUTHOR LINE. The author and copyright lines must stay in every copy
+   and every modified version.
+
+5. END OF USE. A breach of these terms ends your right to use the Software. You
+   must then stop using it and delete every copy.
+
+6. NO WARRANTY. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+   EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. You
+   are responsible for the safe and lawful operation of any aircraft or device
+   that runs the Software.
+
+7. LIMITATION OF LIABILITY. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR
+   ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT
+   OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR ITS
+   USE.
+
+8. PARTS THAT ARE NOT COVERED. These parts belong to others, or are under another
+   license, and keep their own terms:
+   - libs/vl53l1x/core, libs/vl53l1x/platform: STMicroelectronics (terms in the
+     files: BSD 3-clause or ST proprietary)
+
+To buy a license, contact Bao HQ: https://github.com/hqbao

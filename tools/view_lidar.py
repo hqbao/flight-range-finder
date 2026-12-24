@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Author: Bao HQ. Copyright (c) Bao HQ, all rights reserved. Use requires a paid license, see LICENSE.
 import argparse
 import os
 import statistics

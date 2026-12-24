@@ -1,4 +1,5 @@
 #!/bin/bash
+# Author: Bao HQ. Copyright (c) Bao HQ, all rights reserved. Use requires a paid license, see LICENSE.
 usage() {
     cat <<'EOF'
 usage: ./build.sh --build | --flash | --list [--board mini|xiao] [--device PORT] [--usb-frames 0|1] [--int-gpio N] [--clean]
